@@ -80,4 +80,6 @@ sequenceDiagram
         Codex->>Git: Commit plan updates if changed
         Codex-->>You: Report decomposed task
     end
+
+    Note over You: End BUILD loop. Next loop starts in a brand new Codex session.
 ```
